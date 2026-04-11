@@ -66,3 +66,22 @@ async function send() {
 document.getElementById("messageInput").addEventListener("keydown", (e) => {
     if (e.key === "Enter") send();
 });
+
+function typeWords(element, text, speed = 200) {
+  const words = text.split(" ");
+  let index = 0;
+
+  element.innerHTML = "";
+
+  function addWord() {
+    if (index < words.length) {
+      element.innerHTML += words[index] + " ";
+      index++;
+      setTimeout(addWord, speed);
+    }
+  }
+
+  addWord();
+}
+
+typeWords(answer, 150);
