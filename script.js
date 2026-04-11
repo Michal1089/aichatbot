@@ -30,7 +30,7 @@ async function send() {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
-            "Authorization": "Bearer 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"
+            "Authorization": "Bearer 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"
         },
         body: JSON.stringify({
             model: "stepfun/step-3.5-flash:free",
